@@ -1,0 +1,22 @@
+[
+  {"id": "fc01", "term": "AI Agent", "definition": "能自主感知、决策、行动的 AI 系统，接受高层目标后自动完成任务。与 Chatbot 的区别是：Agent 自主推进，不需要每步指令。"},
+  {"id": "fc02", "term": "PDA 循环", "definition": "Perceive（感知）→ Decide（决策）→ Act（执行），Agent 的核心执行循环，不断迭代直到任务完成。"},
+  {"id": "fc03", "term": "Tool Use（工具调用）", "definition": "Agent 调用外部工具（搜索、代码执行、API 等）的能力。工具是 Agent 的'手脚'，让 AI 能真正操控世界。"},
+  {"id": "fc04", "term": "Agent Harness", "definition": "让 Agent 在生产环境中稳定、可靠、可控运行的环境基础设施，包含：提示词工程、中间件、编排层、运行时基础设施、可观测性。"},
+  {"id": "fc05", "term": "Success Rate（成功率）", "definition": "Agent 完成任务的次数占总测试次数的比例。测 100 次成功 80 次 → 80% Success Rate。"},
+  {"id": "fc06", "term": "Pass@k", "definition": "k 次尝试中至少成功一次的概率。单次成功率 60% 时，Pass@3 = 1-(0.4)³ = 93.6%。适合可重复生成类任务。"},
+  {"id": "fc07", "term": "Tool Error Rate", "definition": "工具调用出错的次数占总调用次数的比例。10 次调用中 1 次出错 → 10% Error Rate。"},
+  {"id": "fc08", "term": "Error Recovery（错误恢复）", "definition": "Agent 从工具调用错误中成功恢复的能力。高 Error Recovery = 即使出错也能完成任务。"},
+  {"id": "fc09", "term": "Context Window", "definition": "Agent 在思考时能看到的信息总量，以 token 计量。GPT-4 约 128K tokens ≈ 30 万汉字。是 Agent 的'短期记忆'。"},
+  {"id": "fc10", "term": "Context Overflow", "definition": "上下文窗口被撑满导致早期信息被丢弃的现象。Agent 可能忘记任务目标，问出'我们最开始要做什么'。"},
+  {"id": "fc11", "term": "Trace（追踪日志）", "definition": "Agent 执行过程的完整记录，包含每一轮 PDA 循环。是 Agent 的'黑匣子'，用于调试和问题诊断。"},
+  {"id": "fc12", "term": "Guardrail（安全护栏）", "definition": "限制 Agent 行为边界的机制，防止数据泄露、权限滥用等风险。是 Agent 的'安全带'。"},
+  {"id": "fc13", "term": "Human-in-the-loop (HTL)", "definition": "在关键操作前引入人类判断的设计模式。用于不可逆、高风险操作，不削弱 Agent 能力，而是确保关键决策有人的参与。"},
+  {"id": "fc14", "term": "SWE-bench", "definition": "代码类 Agent 评测的黄金标准，测试 Agent 解决真实 GitHub Issue 的能力。当前最强 Agent 约 50-60% 通过率。"},
+  {"id": "fc15", "term": "GAIA", "definition": "通用 AI 助手评测基准，有 Level 1/2/3 三个难度等级，测试搜索、推理、多步骤的复杂问题能力。"},
+  {"id": "fc16", "term": "Benchmark", "definition": "标准化的评测任务集，用于比较不同 Agent 的能力。可比性、可重复性，但无法覆盖所有场景。"},
+  {"id": "fc17", "term": "Looping（循环异常）", "definition": "Agent 在同一地方反复循环，调用类似工具、得到类似结果，但不推进任务。比如同一搜索词搜索了 5 次。"},
+  {"id": "fc18", "term": "多 Agent 协作", "definition": "多个 Agent 分工合作完成复杂任务。三种模式：层级（主 Agent 分配）、协作（平等共享）、对抗（生成+审查）。"},
+  {"id": "fc19", "term": "HTL 审批模式", "definition": "事前审批（执行前确认）、事后确认（执行后确认）、自动升级（无法处理时升级）、持续监督（实时监控）。"},
+  {"id": "fc20", "term": "评测方案六要素", "definition": "评测目标、评测范围、评测指标、评测方法、判定标准、执行计划。设计完整评测方案需要覆盖这六部分。"}
+]

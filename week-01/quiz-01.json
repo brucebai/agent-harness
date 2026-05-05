@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q1",
+    "question": "AI Agent 和传统 Chatbot 的核心区别是什么？",
+    "options": [
+      "Agent 用更大的模型",
+      "Agent 能自主推进任务，不需要每步都被指令",
+      "Agent 能生成更长文本",
+      "Agent 响应速度更快"
+    ],
+    "answer": 1,
+    "explanation": "Agent 接受高层目标后自主规划、分解、执行，不需要每一步都被人指令。Chatbot 是被动响应者，每句话都需要明确指令。"
+  },
+  {
+    "id": "q2",
+    "question": "PDA 循环中的 'Act' 阶段指什么？",
+    "options": [
+      "Agent 理解用户说的话",
+      "Agent 决定下一步做什么",
+      "Agent 调用工具执行操作",
+      "Agent 评估结果是否正确"
+    ],
+    "answer": 2,
+    "explanation": "Perceive 是感知环境和状态，Decide 是决定下一步做什么，Act 是调用工具执行操作。Act 是 Agent '做' 的阶段。"
+  },
+  {
+    "id": "q3",
+    "question": "为什么 Agent 需要工具（Tools）？",
+    "options": [
+      "让 Agent 运行更快",
+      "工具是 Agent 的'手脚'，让它能操控世界",
+      "工具能让模型更聪明",
+      "工具可以减少 API 调用成本"
+    ],
+    "answer": 1,
+    "explanation": "LLM 是 Agent 的'大脑'，工具是 Agent 的'手脚'。没有工具，Agent 只能生成文字无法实际操作。工具让 Agent 能够搜索、计算、发邮件等。"
+  },
+  {
+    "id": "q4",
+    "question": "Agent Harness 的五个核心组成部分是什么？",
+    "options": [
+      "模型、工具、API、日志、界面",
+      "提示词工程、中间件、编排层、运行时基础设施、可观测性",
+      "输入处理、推理引擎、输出处理、缓存系统、监控",
+      "前端、后端、数据库、部署、安全"
+    ],
+    "answer": 1,
+    "explanation": "Harness 让 Agent 稳定运行，包含：提示词工程（指令）、中间件（检查）、编排层（流程）、运行时基础设施（环境）、可观测性（日志监控）。"
+  },
+  {
+    "id": "q5",
+    "question": "一个任务跑了 10 次，8 次成功，Success Rate 是多少？",
+    "options": [
+      "8%",
+      "80%",
+      "20%",
+      "125%"
+    ],
+    "answer": 1,
+    "explanation": "Success Rate = 成功次数 / 总次数 = 8/10 = 80%。"
+  },
+  {
+    "id": "q6",
+    "question": "Pass@k 指标衡量的是什么？",
+    "options": [
+      "Agent 单次成功的概率",
+      "k 次尝试中至少成功一次的概率",
+      "Agent 执行 k 个任务的总时间",
+      "Agent 的平均准确率"
+    ],
+    "answer": 1,
+    "explanation": "Pass@k 衡量给你 k 次尝试机会，Agent 至少成功一次的概率。单次成功率 60% 时，Pass@3 = 1-(0.4)³ = 93.6%。"
+  },
+  {
+    "id": "q7",
+    "question": "Tool Error Rate 是指什么？",
+    "options": [
+      "工具调用成功的时间占总时间的比例",
+      "工具调用出错的次数占总调用次数的比例",
+      "Agent 无法找到合适工具的次数",
+      "工具执行时间的平均值"
+    ],
+    "answer": 1,
+    "explanation": "Tool Error Rate = 工具调用出错的次数 / 总调用次数。如果 10 次调用中有 1 次出错，Error Rate = 10%。"
+  },
+  {
+    "id": "q8",
+    "question": "如果 Agent 在 Loop 3 的工具调用出错，但没有影响后续执行并成功恢复，这叫什么？",
+    "options": [
+      "Error Propagation（错误传播）",
+      "Error Recovery（错误恢复）",
+      "Context Lost（上下文丢失）",
+      "Looping（循环异常）"
+    ],
+    "answer": 1,
+    "explanation": "Error Recovery 是 Agent 从工具调用错误中成功恢复的能力。即使出错，只要 Agent 能通过重试、换工具等方式完成任务，就是成功恢复。"
+  },
+  {
+    "id": "q9",
+    "question": "SWE-bench 主要测试 Agent 的什么能力？",
+    "options": [
+      "客服对话能力",
+      "网页操作能力",
+      "代码生成和修复能力",
+      "通用问答能力"
+    ],
+    "answer": 2,
+    "explanation": "SWE-bench 测试 Agent 解决真实 GitHub Issue 的能力，需要理解问题、分析代码库、写出正确的代码修复。是代码类 Agent 的黄金标准。"
+  },
+  {
+    "id": "q10",
+    "question": "Context Overflow（上下文溢出）会导致什么问题？",
+    "options": [
+      "Agent 响应速度变慢",
+      "API 调用成本增加",
+      "Agent 丢失早期信息，可能忘记任务目标",
+      "工具调用失败"
+    ],
+    "answer": 2,
+    "explanation": "当上下文窗口满了，新信息会挤出旧信息（早期的约束、目标等）。Agent 可能忘记最初的任务目标，问出'我们最开始要做什么'这样的问题。"
+  }
+]

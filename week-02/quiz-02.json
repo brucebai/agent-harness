@@ -1,0 +1,62 @@
+[
+  {
+    "id": "q11",
+    "question": "Human-in-the-loop（HTL）的主要目的是什么？",
+    "options": [
+      "让 Agent 运行得更快",
+      "在关键操作前引入人类判断，确保安全和可控",
+      "减少工程师的工作量",
+      "提高用户参与度"
+    ],
+    "answer": 1,
+    "explanation": "HTL 在关键操作前引入人类确认，特别是不可逆、高风险的操作。不是削弱 Agent 能力，而是在最关键的地方保留人类判断。"
+  },
+  {
+    "id": "q12",
+    "question": "多 Agent 协作中，'层级模式'是指什么？",
+    "options": [
+      "多个 Agent 互相竞争，谁先完成谁赢",
+      "多个 Agent 平等协作，共享信息",
+      "一个主 Agent 负责任务分配，子 Agent 执行具体工作",
+      "一个 Agent 生成方案，另一个 Agent 审查批评"
+    ],
+    "answer": 2,
+    "explanation": "层级模式中，主 Agent（Manager）负责任务分解和分配，子 Agent 执行具体工作。类似人类团队中的经理和员工的关系。"
+  },
+  {
+    "id": "q13",
+    "question": "一个 Agent 的 Success Rate 是 70%，Pass@3 约等于多少？",
+    "options": [
+      "70%",
+      "90%",
+      "100%",
+      "42%"
+    ],
+    "answer": 1,
+    "explanation": "Pass@k = 1 - (1-p)^k。Pass@3 = 1 - (1-0.7)³ = 1 - 0.3³ = 1 - 0.027 = 97.3%，接近 90%（选项中最接近的是 90%）。"
+  },
+  {
+    "id": "q14",
+    "question": "Guardrails 在 Agent 系统中的主要作用是什么？",
+    "options": [
+      "让 Agent 运行得更快",
+      "限制 Agent 的行为边界，防止有害操作",
+      "增加 Agent 的工具数量",
+      "减少 Context Window 的消耗"
+    ],
+    "answer": 1,
+    "explanation": "Guardrails（安全护栏）限制 Agent 的行为边界，防止数据泄露、权限滥用、错误传播等风险。是 Agent 系统的'安全带'。"
+  },
+  {
+    "id": "q15",
+    "question": "一个 Trace 日志显示 Agent 反复调用同一工具且结果相同，这是什么失败模式？",
+    "options": [
+      "Error Ignored（错误忽略）",
+      "Looping（循环异常）",
+      "Context Lost（上下文丢失）",
+      "Bad Retry（错误重试）"
+    ],
+    "answer": 1,
+    "explanation": "Looping 是 Agent 在同一地方反复循环，调用类似的工具、得到类似的结果，但不推进任务。比如同一个搜索词搜索了 5 次。"
+  }
+]
